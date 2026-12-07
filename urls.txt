@@ -1,0 +1,11 @@
+https://go.dev
+https://github.com
+https://example.com
+https://httpbin.org/status/404
+https://httpbin.org/status/500
+https://httpbin.org/delay/10
+https://this-domain-does-not-exist.invalid
+not-a-valid-url
+https://httpbin.org/status/401
+https://www.inviteera.com/
+https://www.inviera.com/
